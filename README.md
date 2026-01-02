@@ -114,8 +114,9 @@ This ensures fair distribution and prevents dilution of existing providers.
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd dex-amm
+git clone https://github.com/Prasannathoram/decentralized-exchange-amm.git
+cd decentralized-exchange-amm
+
 ```
 
 2. Start Docker environment:
